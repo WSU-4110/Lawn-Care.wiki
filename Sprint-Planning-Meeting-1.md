@@ -1,8 +1,8 @@
-Sprint Goal:
+Sprint Goal: 
 
-Sprint Backlog:
+Sprint Backlog: Startup screen UI, Sign up, Login, Adding job listing, Adding worker profile, View job listings, View worker profile list
 
-Task Breakdown:
+Task Breakdown: Create startup UI, 
 
 Team Capacity Estimation:
 
