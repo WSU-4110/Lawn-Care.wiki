@@ -3,6 +3,7 @@
 **Sprint Backlog:** Startup screen UI, Sign up, Login, Adding job listing, Adding worker profile, View job listings, View worker profile list
 
 **Task Breakdown**
+
 Startup screen UI: Create startup UI
 Signup: Create database for credentials, Create Sign up UI, Process information for clients and job seekers sign up
 Login: Create Login UI
