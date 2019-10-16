@@ -6,20 +6,17 @@
 
 **Task Breakdown**
 
-Startup screen UI: Create startup UI
+Startup screen UI: [Create startup UI](https://github.com/WSU-4110/Lawn-Care/issues/28)
 
-Signup: Create database for credentials, Create Sign up UI, Process information for clients and job seekers sign up
+Signup: [Create database for credentials](https://github.com/WSU-4110/Lawn-Care/issues/29), [Create Sign up UI](https://github.com/WSU-4110/Lawn-Care/issues/30), [Process information for clients and job seekers sign up](https://github.com/WSU-4110/Lawn-Care/issues/31)
 
-Login: Create Login UI
+Login: [Create Login UI](https://github.com/WSU-4110/Lawn-Care/issues/32), [Process Login](https://github.com/WSU-4110/Lawn-Care/issues/36)
 
-Adding job listing: Create Database for job listings, Create add job listing UI
+Adding job listing: [Create Database for job listings](https://github.com/WSU-4110/Lawn-Care/issues/33), [Create add job listing UI](https://github.com/WSU-4110/Lawn-Care/issues/34)
 
-Adding worker profile: Create Database for worker profiles, Create add worker profile UI
+Adding worker profile: [Create Database for worker profiles](https://github.com/WSU-4110/Lawn-Care/issues/35), [ Create add worker profile UI](https://github.com/WSU-4110/Lawn-Care/issues/37)
 
-View job listings: Create view job listings UI
+View your job listings:[Create view your job listings UI](https://github.com/WSU-4110/Lawn-Care/issues/38)
 
-View worker profile list: Create view worker profile list UI
-
-
-**Team Capacity Estimation:**
+View your worker profile: [Create view worker profile UI](https://github.com/WSU-4110/Lawn-Care/issues/39)
 
