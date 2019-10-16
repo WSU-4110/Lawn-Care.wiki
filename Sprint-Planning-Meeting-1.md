@@ -1,7 +1,7 @@
 **Sprint Goal:** Set up basic prototype of system.
 
 
-**Sprint Backlog:** Startup screen UI, Sign up, Login, Adding job listing, Adding worker profile, View job listings, View worker profile list
+**Sprint Backlog:** [Startup screen UI](https://github.com/WSU-4110/Lawn-Care/issues/1), [Sign up](https://github.com/WSU-4110/Lawn-Care/issues/2), [Login](https://github.com/WSU-4110/Lawn-Care/issues/3), [Adding job listing](https://github.com/WSU-4110/Lawn-Care/issues/8), [Adding worker profile](https://github.com/WSU-4110/Lawn-Care/issues/37), [View your job listings](https://github.com/WSU-4110/Lawn-Care/issues/16), [View your worker profile ](https://github.com/WSU-4110/Lawn-Care/issues/19)
 
 
 **Task Breakdown**
