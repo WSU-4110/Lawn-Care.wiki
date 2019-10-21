@@ -6,3 +6,6 @@
 * outline features
 * distribute work among team
 * discuss what we will be working on next 
+
+3. 10/21/19
+* discuss bugs and feature
