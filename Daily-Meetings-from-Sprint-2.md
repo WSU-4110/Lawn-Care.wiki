@@ -9,3 +9,7 @@
 
 3. 10/21/19
 * discuss bugs and feature
+
+4. 10/23/19
+* discuss file errors
+* discuss bugs and fix
