@@ -8,8 +8,14 @@
 * discuss what we will be working on next 
 
 3. 10/21/19
+* search fragments set up
 * discuss bugs and feature
 
 4. 10/23/19
-* discuss file errors
+* discuss file errors with PHP
+* fix PHP scripting issue for worker profile info
+* improve UI
 * discuss bugs and fix
+
+5. 10/28/19
+* searching job seekers completed
