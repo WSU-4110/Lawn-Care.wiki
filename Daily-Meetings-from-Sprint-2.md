@@ -14,9 +14,11 @@
 4. 10/23/19
 * discuss file errors with PHP
 * fix PHP scripting issue for worker profile info
+* place edit/delete buttons for property listings
 * improve UI
 * discuss bugs and fix
 
 5. 10/28/19
 * searching job seekers completed
 * improve navbar design
+* 
