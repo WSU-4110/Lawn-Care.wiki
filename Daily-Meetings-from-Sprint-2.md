@@ -19,3 +19,4 @@
 
 5. 10/28/19
 * searching job seekers completed
+* improve navbar design
