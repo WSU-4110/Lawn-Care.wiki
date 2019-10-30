@@ -1,0 +1,1 @@
+Welcome to the Lawn-Care App! This is the home page for this project's wiki. On this wiki you will find details about our sprint meetings.
