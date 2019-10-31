@@ -27,3 +27,7 @@
 6. 10/30/19
 * searching properties completed
 * delete and edit buttons completed for properties
+
+7. 10/31/19
+* integration
+* integration testing
