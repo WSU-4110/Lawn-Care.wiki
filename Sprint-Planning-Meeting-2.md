@@ -6,5 +6,16 @@ Date: 10/16/2019
 
 **Task Breakdown**
 
-**Team Capacity Estimation:**
+Search: Create Search screen UI, Implement Search for workers, Implement Search for owners
+
+Edit worker profile:
+
+Delete worker profile:
+
+Edit job posting:
+
+Delete job posting:
+
+Improve old UIs: Sign up UI, Sign in UI
+
 
