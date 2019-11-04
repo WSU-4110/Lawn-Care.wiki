@@ -14,8 +14,8 @@ Delete worker profile:
 
 Edit job posting:
 
-Delete job posting:
+Delete job posting: Implement Delete feature.
 
-Improve old UIs: Sign up UI, Sign in UI
+Improve old UIs: Sign up UI, Sign in UI, addProperty UI, viewYourProperties UI,
 
 
