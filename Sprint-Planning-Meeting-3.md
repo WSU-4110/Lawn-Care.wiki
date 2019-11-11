@@ -10,7 +10,7 @@ Administrative view: admin login to get own view, can delete any item
 
 Job seeker verification: admin login to see unverified users, admin can approve or reject
 
-Filter results in view: can pick pre-selected items to filter the search instead of typing
+Filter results in view: Enter filter query, Restrict search results to filter query
 
 Uploading pictures: 
 
