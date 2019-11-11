@@ -4,7 +4,7 @@
 
 11/06/2019
 * discussion on forwarding from search to specific page
- * can disable buttons on profile page for owners
+  * can disable buttons on profile page for owners
 
 11/11/2019
 * troubleshoot image uploading, attempt with AWS
