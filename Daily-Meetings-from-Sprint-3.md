@@ -12,3 +12,4 @@
   * a worker in search results shows worker profile
   * a property in search results shows a property info page
 * come up with idea on how to filter
+* discuss use of state pattern for admin view
