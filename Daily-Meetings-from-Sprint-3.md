@@ -8,3 +8,6 @@
 
 11/11/2019
 * troubleshoot image uploading, attempt with AWS
+* finish page redirects
+  * a worker in search results shows worker profile
+  * a property in search results shows a property info page
