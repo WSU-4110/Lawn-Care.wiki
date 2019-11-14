@@ -13,3 +13,15 @@
   * a property in search results shows a property info page
 * come up with idea on how to filter
 * discuss use of state pattern for admin view
+
+11/13/2019
+* talk about logout button location
+* talk about google map api, adding address to map
+* discover slow down when adding photo
+
+11/14/2019
+* created admin class
+  * added some buttons for the admin
+* implemented simple map functionality
+* filtering for workers and owners completed
+  * filter based on work offered/needed
