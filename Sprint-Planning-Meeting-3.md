@@ -2,7 +2,7 @@ Date: 10/31/2019
 
 **Sprint Goal:** 
 
-**Sprint Backlog:** [Filter results in view](https://github.com/WSU-4110/Lawn-Care/issues/7), [view job seekers](https:[view map of job postings](https://github.com/WSU-4110/Lawn-Care/issues/11)/github.com/WSU-4110/Lawn-Care/issues/5), [view job listings](https://github.com/WSU-4110/Lawn-Care/issues/4), , administrative view,job seeker verification, ratings system, upload pictures, contact and feedback page, security features
+**Sprint Backlog:** [Filter results in view](https://github.com/WSU-4110/Lawn-Care/issues/7), [view job seekers](https://github.com/WSU-4110/Lawn-Care/issues/5), [view job listings](https://github.com/WSU-4110/Lawn-Care/issues/4), [view map of job postings](https://github.com/WSU-4110/Lawn-Care/issues/11), administrative view,job seeker verification, ratings system, upload pictures, contact and feedback page, security features
 
 **Task Breakdown**
 
