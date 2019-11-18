@@ -25,3 +25,7 @@
 * implemented simple map functionality
 * filtering for workers and owners completed
   * filter based on work offered/needed
+
+11/18/2019
+* logout button added
+* work on admin state
