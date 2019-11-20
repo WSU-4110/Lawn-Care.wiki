@@ -29,3 +29,7 @@
 11/18/2019
 * logout button added
 * work on admin state
+
+11/20/2019
+* ratings system completed
+* work on contact page
