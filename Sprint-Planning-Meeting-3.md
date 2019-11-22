@@ -20,6 +20,6 @@ Uploading pictures:
 
 Security features: encryption of password, https
 
-Contact and feedback page: 
+Contact and about page: Create page with our information
 
 Ratings system: get customer ratings, show worker average ratings
