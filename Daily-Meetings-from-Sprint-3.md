@@ -33,3 +33,7 @@
 11/20/2019
 * ratings system completed
 * work on contact page
+
+11/21/2019
+* integrate sprint 3 features
+* test integrated master
